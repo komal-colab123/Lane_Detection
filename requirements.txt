@@ -1,0 +1,15 @@
+# ── Core ──────────────────────────────────────────────────────
+flask>=3.0
+werkzeug>=3.0
+python-dotenv>=1.0
+
+# ── Computer Vision ───────────────────────────────────────────
+opencv-python-headless>=4.9
+numpy>=1.26
+
+# ── AI / LLM (choose one or both) ────────────────────────────
+openai>=1.0              # OpenAI GPT-4o-mini chatbot
+google-generativeai>=0.5 # Gemini 1.5 Flash chatbot
+
+# ── Database ──────────────────────────────────────────────────
+# sqlite3 is part of Python standard library (no install needed)
